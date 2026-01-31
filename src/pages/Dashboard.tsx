@@ -39,7 +39,7 @@ export default function Dashboard() {
         setResults(validationResults);
 
         // Generate context-aware competitor data
-        const competitorData = generateMockCompetitors(data.title, data.competitors, data);
+        const competitorData = generateMockCompetitors(data.competitors, data);
         setCompetitors(competitorData);
 
         // Generate context-aware action plan

@@ -1,10 +1,10 @@
-import { motion } from 'framer-motion';
-import { ButtonHTMLAttributes, ReactNode } from 'react';
+import { motion, HTMLMotionProps } from 'framer-motion';
+import { ReactNode } from 'react';
 
 // DESIGNER NOTE: All styling classes are separated for easy modification
 // The motion properties handle animations - modify durations/scales as needed
 
-interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
+interface ButtonProps extends HTMLMotionProps<'button'> {
     variant?: 'primary' | 'secondary' | 'ghost';
     isLoading?: boolean;
     children: ReactNode;

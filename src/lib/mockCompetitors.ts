@@ -26,7 +26,6 @@ function parseCompetitorNames(competitorsText: string): string[] {
  * Generate competitor analysis based on business type
  */
 export function generateMockCompetitors(
-    ideaTitle: string,
     competitorsText: string,
     ideaData?: IdeaFormData
 ): Competitor[] {
